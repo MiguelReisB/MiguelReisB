@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="492" viewBox="0 0 850 492">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="514" viewBox="0 0 850 514">
 <style>
 text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 14px; white-space: pre; }
 .green { fill: #3fb950; } .white { fill: #e6edf3; } .gray { fill: #8b949e; }
@@ -8,27 +8,28 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans 
 @keyframes appear { to { opacity: 1; } }
 @keyframes blink { 50% { opacity: 0; } }
 </style>
-<rect x=".5" y=".5" width="849" height="491" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x=".5" y=".5" width="849" height="513" rx="10" fill="#0d1117" stroke="#30363d"/>
 <line x1="0" y1="36" x2="850" y2="36" stroke="#30363d"/>
 <circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
 <text x="425" y="23" text-anchor="middle" class="gray">MiguelReisB — bash</text>
 <g class="l" style="animation-delay:0.00s"><text x="24" y="66" class="green" >miguel@github</text><text x="141" y="66" class="gray" >:~$</text><text x="176" y="66" class="white" >./stats.py --all-branches</text></g>
-<g class="l" style="animation-delay:0.15s"><text x="24" y="88" class="gray" >commits ..............</text><text x="230" y="88" class="cyan" >381</text></g>
+<g class="l" style="animation-delay:0.15s"><text x="24" y="88" class="gray" >commits ..............</text><text x="230" y="88" class="cyan" >383</text></g>
 <g class="l" style="animation-delay:0.30s"><text x="24" y="110" class="gray" >repositories .........</text><text x="230" y="110" class="cyan" >12</text></g>
 <g class="l" style="animation-delay:0.45s"><text x="24" y="132" class="gray" >pull_requests ........</text><text x="230" y="132" class="cyan" >46</text></g>
 <g class="l" style="animation-delay:0.60s"><text x="24" y="154" class="gray" >open_issues ..........</text><text x="230" y="154" class="cyan" >11</text></g>
 <g class="l" style="animation-delay:0.75s"><text x="24" y="176" class="gray" >stars ................</text><text x="230" y="176" class="cyan" >12</text></g>
-<g class="l" style="animation-delay:0.90s"><text x="24" y="208" class="green" >miguel@github</text><text x="141" y="208" class="gray" >:~$</text><text x="176" y="208" class="white" >./languages.sh --top 5</text></g>
+<g class="l" style="animation-delay:0.90s"><text x="24" y="208" class="green" >miguel@github</text><text x="141" y="208" class="gray" >:~$</text><text x="176" y="208" class="white" >./languages.sh --top 6</text></g>
 <g class="l" style="animation-delay:1.05s"><text x="24" y="230" class="white" >Java</text><text x="200" y="230" class="empty" textLength="300" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text><text x="200" y="230" class="" fill="#b07219" textLength="80" lengthAdjust="spacingAndGlyphs">████████</text><text x="516" y="230" class="gray" > 25.6%</text></g>
 <g class="l" style="animation-delay:1.20s"><text x="24" y="252" class="white" >Dart</text><text x="200" y="252" class="empty" textLength="300" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text><text x="200" y="252" class="" fill="#00B4AB" textLength="60" lengthAdjust="spacingAndGlyphs">██████</text><text x="516" y="252" class="gray" > 20.8%</text></g>
 <g class="l" style="animation-delay:1.35s"><text x="24" y="274" class="white" >HTML</text><text x="200" y="274" class="empty" textLength="300" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text><text x="200" y="274" class="" fill="#e34c26" textLength="40" lengthAdjust="spacingAndGlyphs">████</text><text x="516" y="274" class="gray" > 14.9%</text></g>
 <g class="l" style="animation-delay:1.50s"><text x="24" y="296" class="white" >CSS</text><text x="200" y="296" class="empty" textLength="300" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text><text x="200" y="296" class="" fill="#663399" textLength="30" lengthAdjust="spacingAndGlyphs">███</text><text x="516" y="296" class="gray" > 11.2%</text></g>
 <g class="l" style="animation-delay:1.65s"><text x="24" y="318" class="white" >Python</text><text x="200" y="318" class="empty" textLength="300" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text><text x="200" y="318" class="" fill="#3572A5" textLength="30" lengthAdjust="spacingAndGlyphs">███</text><text x="516" y="318" class="gray" > 10.9%</text></g>
-<g class="l" style="animation-delay:1.80s"><text x="24" y="350" class="green" >miguel@github</text><text x="141" y="350" class="gray" >:~$</text><text x="176" y="350" class="white" >git log --oneline -3</text></g>
-<g class="l" style="animation-delay:1.95s"><text x="24" y="372" class="yellow" >fa03286</text><text x="100" y="372" class="white" >(SIHD-DATASUS) Atualização do script - condiz e se assemelha ao do SIASUS</text></g>
-<g class="l" style="animation-delay:2.10s"><text x="24" y="394" class="yellow" >9887813</text><text x="100" y="394" class="white" >(SIHD-DATASUS) Atualização do gitignore - todas as pastas e arquivos ficam na rel…</text></g>
-<g class="l" style="animation-delay:2.25s"><text x="24" y="416" class="yellow" >49bc377</text><text x="100" y="416" class="white" >(SIHD-DATASUS) Atualização do workflow</text></g>
-<g class="l" style="animation-delay:2.40s"><text x="24" y="448" class="gray" ># updated by GitHub Actions on Dec 09, 2026 23:44 (BRT)</text></g>
-<g class="l" style="animation-delay:2.55s"><text x="24" y="470" class="green" >miguel@github</text><text x="141" y="470" class="gray" >:~$</text><text x="176" y="470" class="white" ></text></g>
-<rect class="cursor" x="176" y="457" width="9" height="16"/>
+<g class="l" style="animation-delay:1.80s"><text x="24" y="340" class="white" >JavaScript</text><text x="200" y="340" class="empty" textLength="300" lengthAdjust="spacingAndGlyphs">██████████████████████████████</text><text x="200" y="340" class="" fill="#f1e05a" textLength="30" lengthAdjust="spacingAndGlyphs">███</text><text x="516" y="340" class="gray" >  8.9%</text></g>
+<g class="l" style="animation-delay:1.95s"><text x="24" y="372" class="green" >miguel@github</text><text x="141" y="372" class="gray" >:~$</text><text x="176" y="372" class="white" >git log --oneline -3</text></g>
+<g class="l" style="animation-delay:2.10s"><text x="24" y="394" class="yellow" >fa03286</text><text x="100" y="394" class="white" >(SIHD-DATASUS) Atualização do script - condiz e se assemelha ao do SIASUS</text></g>
+<g class="l" style="animation-delay:2.25s"><text x="24" y="416" class="yellow" >9887813</text><text x="100" y="416" class="white" >(SIHD-DATASUS) Atualização do gitignore - todas as pastas e arquivos ficam na rel…</text></g>
+<g class="l" style="animation-delay:2.40s"><text x="24" y="438" class="yellow" >49bc377</text><text x="100" y="438" class="white" >(SIHD-DATASUS) Atualização do workflow</text></g>
+<g class="l" style="animation-delay:2.55s"><text x="24" y="470" class="gray" ># updated by GitHub Actions on Dec 10, 2026 09:57 (BRT)</text></g>
+<g class="l" style="animation-delay:2.70s"><text x="24" y="492" class="green" >miguel@github</text><text x="141" y="492" class="gray" >:~$</text><text x="176" y="492" class="white" ></text></g>
+<rect class="cursor" x="176" y="479" width="9" height="16"/>
 </svg>
