@@ -2,7 +2,7 @@ name: Update stats
 
 on:
   schedule:
-    - cron: "17 9 * * *" # daily at 06:17 Brasília time (cron runs in UTC)
+    - cron: "0 10 * * *" # daily at 07:00am - Brasília time | standardizing with my other projects with automatic workflow
   workflow_dispatch: # enables the "Run workflow" button
 
 permissions:
@@ -25,4 +25,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/terminal-stats.svg
-          git diff --cached --quiet || (git commit -m "chore: update stats" && git push)
+          git diff --cached --quiet || (git commit -m "tarefa: atualizando estatísticas" && git push)
