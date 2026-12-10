@@ -164,15 +164,26 @@ def render(data, now):
 
     y += 10
     command("./languages.sh --top 6")
-    for name, pct, color in data["languages"]:
-        filled = round(pct / 100 * 30)
-        line(
-            (24, truncate(name, 18), "white", ""),
-            (200, "█" * 30, "empty", 'textLength="300" lengthAdjust="spacingAndGlyphs"'),
-            *([(200, "█" * filled, "", f'fill="{color}" textLength="{filled * 10}" '
-                'lengthAdjust="spacingAndGlyphs"')] if filled else []),
-            (516, f"{pct:5.1f}%", "gray", ""),
-        )
+    langs = data["languages"]
+    rest = 100 - sum(pct for _, pct, _ in langs)
+    if rest >= 0.05:
+        langs = langs + [("Other", rest, "#6e7681")]
+
+    x, bar = 24, ""
+    for _, pct, color in langs:
+        width = pct / 100 * 802
+        bar += f'<rect x="{x:.2f}" y="{y - 13}" width="{width:.2f}" height="16" fill="{color}"/>'
+        x += width
+    lines.append(f'<g class="l" style="animation-delay:{len(lines) * 0.15:.2f}s">{bar}</g>')
+    y += 28
+
+    for i in range(0, len(langs), 4):  # legend: 4 per row
+        segments = []
+        for col, (name, pct, color) in enumerate(langs[i:i + 4]):
+            left = 24 + col * 205
+            segments.append((left, "■", "", f'fill="{color}"'))
+            segments.append((left + 18, f"{truncate(name, 12)} {pct:.1f}%", "white", ""))
+        line(*segments)
 
     y += 10
     command("git log --oneline -3")
