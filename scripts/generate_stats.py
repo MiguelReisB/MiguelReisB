@@ -117,7 +117,7 @@ def collect():
                 languages_by_size[name] = (total + e["size"], color)
 
     total_size = sum(t for t, _ in languages_by_size.values()) or 1
-    top = sorted(languages_by_size.items(), key=lambda i: i[1][0], reverse=True)[:5]
+    top = sorted(languages_by_size.items(), key=lambda i: i[1][0], reverse=True)[:6]
     public_commits = sorted((c for c in commits.values() if c["public"]),
                             key=lambda c: c["committedDate"], reverse=True)
 
@@ -163,7 +163,7 @@ def render(data, now):
         line((24, f"{name} ".ljust(22, "."), "gray", ""), (230, value, "cyan", ""))
 
     y += 10
-    command("./languages.sh --top 5")
+    command("./languages.sh --top 6")
     for name, pct, color in data["languages"]:
         filled = round(pct / 100 * 30)
         line(
