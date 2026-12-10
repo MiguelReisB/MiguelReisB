@@ -2,7 +2,7 @@ name: Update stats
 
 on:
   schedule:
-    - cron: "0 10 * * *" # daily at 07:00am - Brasília time | standardizing with my other projects with automatic workflow
+    - cron: "17 */6 * * *" # every 6 hours - Brasília time
   workflow_dispatch: # enables the "Run workflow" button
 
 permissions:
