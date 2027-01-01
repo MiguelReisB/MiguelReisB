@@ -17,7 +17,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans 
 <g class="l" style="animation-delay:0.30s"><text x="24" y="110" class="gray" >repositories .........</text><text x="230" y="110" class="cyan" >15</text></g>
 <g class="l" style="animation-delay:0.45s"><text x="24" y="132" class="gray" >pull_requests ........</text><text x="230" y="132" class="cyan" >47</text></g>
 <g class="l" style="animation-delay:0.60s"><text x="24" y="154" class="gray" >open_issues ..........</text><text x="230" y="154" class="cyan" >11</text></g>
-<g class="l" style="animation-delay:0.75s"><text x="24" y="176" class="gray" >stars ................</text><text x="230" y="176" class="cyan" >18</text></g>
+<g class="l" style="animation-delay:0.75s"><text x="24" y="176" class="gray" >stars ................</text><text x="230" y="176" class="cyan" >19</text></g>
 <g class="l" style="animation-delay:0.90s"><text x="24" y="208" class="green" >miguel@github</text><text x="141" y="208" class="gray" >:~$</text><text x="176" y="208" class="white" >./languages.sh --top 6</text></g>
 <g class="l" style="animation-delay:1.05s"><rect x="24.00" y="217" width="174.37" height="16" fill="#b07219"/><rect x="198.37" y="217" width="142.00" height="16" fill="#00B4AB"/><rect x="340.37" y="217" width="136.10" height="16" fill="#3572A5"/><rect x="476.48" y="217" width="106.03" height="16" fill="#e34c26"/><rect x="582.51" y="217" width="78.30" height="16" fill="#663399"/><rect x="660.81" y="217" width="66.56" height="16" fill="#f1e05a"/><rect x="727.37" y="217" width="98.63" height="16" fill="#6e7681"/></g>
 <g class="l" style="animation-delay:1.20s"><text x="24" y="258" class="" fill="#b07219">■</text><text x="42" y="258" class="white" >Java 21.7%</text><text x="229" y="258" class="" fill="#00B4AB">■</text><text x="247" y="258" class="white" >Dart 17.7%</text><text x="434" y="258" class="" fill="#3572A5">■</text><text x="452" y="258" class="white" >Python 17.0%</text><text x="639" y="258" class="" fill="#e34c26">■</text><text x="657" y="258" class="white" >HTML 13.2%</text></g>
@@ -26,7 +26,7 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans 
 <g class="l" style="animation-delay:1.65s"><text x="24" y="334" class="yellow" >9cbaa65</text><text x="100" y="334" class="white" >(hypr-dev-dashboard) Referencing the new preview image correctly</text></g>
 <g class="l" style="animation-delay:1.80s"><text x="24" y="356" class="yellow" >83f280a</text><text x="100" y="356" class="white" >(hypr-dev-dashboard) Rename to devDashboardPreview.png</text></g>
 <g class="l" style="animation-delay:1.95s"><text x="24" y="378" class="yellow" >cd7b466</text><text x="100" y="378" class="white" >(hypr-dev-dashboard) Updating the launcher bash file</text></g>
-<g class="l" style="animation-delay:2.10s"><text x="24" y="410" class="gray" ># updated by GitHub Actions on Jan 01, 2027 03:57 (BRT)</text></g>
+<g class="l" style="animation-delay:2.10s"><text x="24" y="410" class="gray" ># updated by GitHub Actions on Jan 01, 2027 16:53 (BRT)</text></g>
 <g class="l" style="animation-delay:2.25s"><text x="24" y="432" class="green" >miguel@github</text><text x="141" y="432" class="gray" >:~$</text><text x="176" y="432" class="white" ></text></g>
 <rect class="cursor" x="176" y="419" width="9" height="16"/>
 </svg>
