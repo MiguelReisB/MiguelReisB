@@ -23,10 +23,10 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans 
 <g class="l" style="animation-delay:1.20s"><text x="24" y="258" class="" fill="#b07219">■</text><text x="42" y="258" class="white" >Java 21.7%</text><text x="229" y="258" class="" fill="#00B4AB">■</text><text x="247" y="258" class="white" >Dart 17.7%</text><text x="434" y="258" class="" fill="#3572A5">■</text><text x="452" y="258" class="white" >Python 17.0%</text><text x="639" y="258" class="" fill="#e34c26">■</text><text x="657" y="258" class="white" >HTML 13.2%</text></g>
 <g class="l" style="animation-delay:1.35s"><text x="24" y="280" class="" fill="#663399">■</text><text x="42" y="280" class="white" >CSS 9.8%</text><text x="229" y="280" class="" fill="#f1e05a">■</text><text x="247" y="280" class="white" >JavaScript 8.3%</text><text x="434" y="280" class="" fill="#6e7681">■</text><text x="452" y="280" class="white" >Other 12.3%</text></g>
 <g class="l" style="animation-delay:1.50s"><text x="24" y="312" class="green" >miguel@github</text><text x="141" y="312" class="gray" >:~$</text><text x="176" y="312" class="white" >git log --oneline -3</text></g>
-<g class="l" style="animation-delay:1.65s"><text x="24" y="334" class="yellow" >9cbaa65</text><text x="100" y="334" class="white" >(hypr-dev-dashboard) Referencing the new preview image correctly</text></g>
-<g class="l" style="animation-delay:1.80s"><text x="24" y="356" class="yellow" >83f280a</text><text x="100" y="356" class="white" >(hypr-dev-dashboard) Rename to devDashboardPreview.png</text></g>
-<g class="l" style="animation-delay:1.95s"><text x="24" y="378" class="yellow" >cd7b466</text><text x="100" y="378" class="white" >(hypr-dev-dashboard) Updating the launcher bash file</text></g>
-<g class="l" style="animation-delay:2.10s"><text x="24" y="410" class="gray" ># updated by GitHub Actions on Jan 02, 2027 03:20 (BRT)</text></g>
+<g class="l" style="animation-delay:1.65s"><text x="24" y="334" class="yellow" >8c1648b</text><text x="100" y="334" class="white" >(hypr-desktop-widgets) Updating the README</text></g>
+<g class="l" style="animation-delay:1.80s"><text x="24" y="356" class="yellow" >9a5413a</text><text x="100" y="356" class="white" >(hypr-desktop-widgets) Updating the README file</text></g>
+<g class="l" style="animation-delay:1.95s"><text x="24" y="378" class="yellow" >97cdaa3</text><text x="100" y="378" class="white" >(hypr-desktop-widgets) Dekstop preview with all widgets</text></g>
+<g class="l" style="animation-delay:2.10s"><text x="24" y="410" class="gray" ># updated by GitHub Actions on Jan 02, 2027 15:25 (BRT)</text></g>
 <g class="l" style="animation-delay:2.25s"><text x="24" y="432" class="green" >miguel@github</text><text x="141" y="432" class="gray" >:~$</text><text x="176" y="432" class="white" ></text></g>
 <rect class="cursor" x="176" y="419" width="9" height="16"/>
 </svg>
